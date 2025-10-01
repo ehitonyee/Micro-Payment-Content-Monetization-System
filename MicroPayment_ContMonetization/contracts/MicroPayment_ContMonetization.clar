@@ -378,7 +378,6 @@
         (ok amount)
     )
 )
-
 ;; Gift content access to another user
 (define-public (gift-content (content-id uint) (recipient principal))
     (let
