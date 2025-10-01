@@ -360,7 +360,6 @@
         (ok true)
     )
 )
-
 ;; Platform owner withdraws fees
 (define-public (withdraw-platform-fees)
     (let
