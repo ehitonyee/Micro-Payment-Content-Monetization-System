@@ -287,7 +287,6 @@
         (ok amount)
     )
 )
-
 ;; Rate content (1-5 stars)
 (define-public (rate-content (content-id uint) (rating uint) (comment (string-ascii 200)))
     (let
