@@ -161,7 +161,6 @@
         (ok content-id)
     )
 )
-
 ;; Purchase content access
 (define-public (purchase-content (content-id uint))
     (let
