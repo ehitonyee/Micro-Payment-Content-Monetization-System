@@ -265,7 +265,6 @@
         (ok true)
     )
 )
-
 ;; Creator withdraws earnings
 (define-public (withdraw-earnings)
     (let
