@@ -227,7 +227,6 @@
         (ok true)
     )
 )
-
 ;; Update content details
 (define-public (update-content (content-id uint) (title (string-ascii 100)) 
                                (description (string-ascii 500)) (price uint))
